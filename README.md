@@ -6,7 +6,7 @@ A responsive personal portfolio for Yoko — Full-Stack Developer | AI Engineer.
 
 1. In Cloudflare Dashboard, open **Workers & Pages → Create → Pages → Connect to Git**.
 2. Select `zero007008/portfolio` and the `main` branch.
-3. Framework preset: **None**. Build command: leave blank. Build output directory: `/` (repository root).
+3. Framework preset: **None**. Build command: leave blank. Build output directory: `.` (repository root).
 4. Deploy. Connect a custom domain from the Pages project **Custom domains** tab; follow the DNS instructions Cloudflare provides.
 5. HTTPS is provided by Cloudflare after the domain is active. The repository includes baseline security headers in `_headers`.
 
