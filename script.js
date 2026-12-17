@@ -1,1 +1,47 @@
-const menuButton=document.querySelector(".menu-toggle");const nav=document.querySelector("nav");menuButton?.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open))});nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuButton?.setAttribute("aria-expanded","false")}));document.querySelector("#year").textContent=new Date().getFullYear();const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));const petalLayer=document.querySelector(".petal-layer");if(petalLayer&&!matchMedia("(prefers-reduced-motion: reduce)").matches){for(let i=0;i<18;i++){const petal=document.createElement("i");petal.className="petal";petal.style.left=(Math.random()*100)+"%";petal.style.animationDuration=(9+Math.random()*13)+"s";petal.style.animationDelay=(-Math.random()*18)+"s";petal.style.transform="rotate("+(Math.random()*160)+"deg)";petalLayer.appendChild(petal)}}const form=document.querySelector("#contact-form");const status=document.querySelector("#form-status");form?.addEventListener("submit",async event=>{event.preventDefault();status.className="form-status";status.textContent="Sending your message…";const button=form.querySelector("button[type=submit]");button.disabled=true;try{const payload=Object.fromEntries(new FormData(form).entries());const response=await fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});const result=await response.json().catch(()=>({}));if(!response.ok)throw new Error(result.error||"Message could not be sent. Please try again.");status.className="form-status success";status.textContent="Your message has been sent. Thank you — I'll get back to you.";form.reset();if(window.turnstile)window.turnstile.reset()}catch(error){status.className="form-status error";status.textContent=error.message||"Something went wrong. Please try again."}finally{button.disabled=false}});
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.querySelector("#main-nav");
+
+menuButton?.addEventListener("click", () => {
+  const isOpen = nav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+});
+
+nav?.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuButton?.setAttribute("aria-expanded", "false");
+    menuButton?.setAttribute("aria-label", "Open navigation");
+  });
+});
+
+const year = document.querySelector("#year");
+if (year) year.textContent = new Date().getFullYear();
+
+const revealItems = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        currentObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach((item) => observer.observe(item));
+} else {
+  revealItems.forEach((item) => item.classList.add("visible"));
+}
+
+const petalLayer = document.querySelector(".petal-layer");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (petalLayer && !reduceMotion) {
+  for (let i = 0; i < 16; i += 1) {
+    const petal = document.createElement("i");
+    petal.className = "petal";
+    petal.style.left = `${Math.random() * 100}%`;
+    petal.style.animationDuration = `${9 + Math.random() * 13}s`;
+    petal.style.animationDelay = `${-Math.random() * 18}s`;
+    petalLayer.appendChild(petal);
+  }
+}
