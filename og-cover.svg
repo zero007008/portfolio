@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101310"/><stop offset="1" stop-color="#28342a"/></linearGradient><radialGradient id="r"><stop stop-color="#d8e99b" stop-opacity=".2"/><stop offset="1" stop-color="#d8e99b" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="630" fill="url(#g)"/><circle cx="930" cy="290" r="390" fill="url(#r)"/>
-<path d="M0 510 170 350 260 425 390 230 520 420 660 300 850 510V630H0Z" fill="#dce4d9" opacity=".18"/>
-<path d="M680 265c20-100 130-170 225-130 75 32 94 110 48 162-40 46-110 42-134 0-20-37 8-77 48-74m-185 44c-55-15-100-55-110-105 42 10 75 5 108-17-29-33-35-69-16-103 29 33 64 48 105 46m180 14c45-38 94-53 140-35-33 22-54 49-61 82 42-18 79-14 111 11-49 9-85 33-105 74" fill="none" stroke="#eef2e9" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
-<text x="92" y="120" fill="#d8e99b" font-family="Arial,sans-serif" font-size="22" letter-spacing="8">COMPUTER SCIENCE · AI ENGINEERING</text>
-<text x="88" y="330" fill="#f2f2eb" font-family="Georgia,serif" font-size="112">Yoko.</text>
-<text x="96" y="405" fill="#c2cbbf" font-family="Arial,sans-serif" font-size="28">Curious by nature. Building toward AI.</text>
-<text x="96" y="560" fill="#8d9a8c" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">MYANMAR · 2026</text>
+<rect width="1200" height="630" fill="#f4f0e8"/>
+<circle cx="915" cy="278" r="260" fill="#b84b36" opacity=".12"/>
+<path d="M620 455 760 290 835 355 940 180 1035 340 1120 260 1200 390V630H620Z" fill="#77766d" opacity=".22"/>
+<path d="M820 240c-60-95-185-65-210 35-24 92 65 142 136 95 55-37 34-92-9-88-38 4-48 47-17 64 40 21 98 4 116 54 23 63-35 118-99 122-65 4-111-31-148-75" fill="none" stroke="#292823" stroke-width="30" stroke-linecap="round"/>
+<path d="M820 240c-60-95-185-65-210 35-24 92 65 142 136 95 55-37 34-92-9-88-38 4-48 47-17 64 40 21 98 4 116 54 23 63-35 118-99 122-65 4-111-31-148-75" fill="none" stroke="#f4f0e8" stroke-width="20" stroke-linecap="round"/>
+<path d="M795 222q-15-44 8-73 25 28 29 59m-13 20q16-42 56-49 0 34-24 58m-30-3q40-22 80 2l30 25-35 9 13 22q-38 14-70-12" fill="#f4f0e8" stroke="#292823" stroke-width="7" stroke-linejoin="round"/>
+<path d="M0 520q180-85 350 0t340 0" fill="none" stroke="#55534b" stroke-width="3" opacity=".22"/>
+<text x="90" y="105" font-family="monospace" font-size="18" letter-spacing="6" fill="#b84b36">COMPUTER SCIENCE / MYANMAR</text>
+<text x="84" y="315" font-family="Georgia,serif" font-size="112" fill="#24231f">Yoko.</text>
+<text x="92" y="390" font-family="Georgia,serif" font-size="37" font-style="italic" fill="#b84b36">Curious by nature. Building toward AI.</text>
+<text x="92" y="550" font-family="monospace" font-size="15" letter-spacing="5" fill="#817a70">NUCS MYANMAR · 2026</text>
 </svg>
