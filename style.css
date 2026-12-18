@@ -15,6 +15,7 @@ a{color:inherit}
 .wordmark span{color:var(--accent)}
 .header-note{font:8px var(--mono);letter-spacing:.15em;color:var(--muted)}
 .site-nav{margin-left:auto;display:flex;align-items:center;gap:36px}
+.menu-toggle{display:none}
 .site-nav a{font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--ink-soft);transition:color .2s}
 .site-nav a:hover,.text-link:hover,.inline-link:hover{color:var(--accent)}
 .site-nav .nav-cta{padding:12px 15px;border:1px solid var(--ink);color:var(--ink)}
